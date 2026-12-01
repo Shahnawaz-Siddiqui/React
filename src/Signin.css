@@ -1,37 +1,61 @@
- @import url('https://www.w3schools.com/w3css/4/w3.css');
+  @import url('https://www.w3schools.com/w3css/4/w3.css');
        * {
-            margin:1%;
-            
-           
-        }
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
     .div1
     {
-        background-color:#0F172A;
+        /* background-color:#0F172A;
         border-radius: 8vmax;
         font-size: 6.5vmin;
         width:10vmin;
-        height:10vmin;
+        height:10vmin; */
+
+          background-color: #0F172A;
+    border-radius: 50%;
+    font-size: 6.5vmin;
+    width: 10vmin;
+    height: 10vmin;
+     display: flex;
+    justify-content: center;
+    align-items: center;
         
        
 
     }
     .parent{
          display: flex;
-        text-align: center;
+        align-items:center;
         justify-content: center;
     }
     h1{
-        color:#0F172A;
+        
         font-weight: bolder;
+        background-color: yellow;
+    color:red;
+        
     }
     .create
         {
-            width:15vmax;
+            /* width:15vmax;
             height:5vmin;
              border-radius:1vmin;
              background-color: #0F172A;
              color:white;
-             font-weight: bolder;
+             font-weight: bolder; */
+
+              width: 220px;
+    min-height: 42px;
+    border-radius: 8px;
+    background-color: #0F172A;
+    color: white;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: color 0.3s ease;
         }
         .create:hover{
             color:#10B981;
@@ -54,4 +78,6 @@
         @keyframes spin {
   from { transform: rotateY(0deg); }
   to { transform: rotateY(360deg); }
-}
+
+
+} 

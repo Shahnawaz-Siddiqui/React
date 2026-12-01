@@ -1,6 +1,9 @@
 
 import React from "react";
 import './Signup.css'
+import { Link } from "react-router-dom";
+import { Outlet } from "react-router-dom";
+import TextInput from "./TextInput";
 const Signup = () => {
 
      return(
@@ -15,16 +18,26 @@ const Signup = () => {
         <div className="w3-container parent">
            
              <form>
-                 <label>Full Name</label><br/>
-                 <input  type="text" title="Enter your name"/><br/>
-                 <label>Email</label><br/>
+                 {/* <label>Full Name</label><br/>
+                 <input  type="text" title="Enter your name"/><br/> */}
+                 <TextInput labelText="Name" placeHolderText=" Enter your name"/>
+                 
                  <input  type="email" title="Enter your email"/><br/>
                  <label>Password</label><br/>
                  <input  type="password" title="Enter password"/><br/><br/>
              </form>
              </div>
-              <center><button class="create" >Create Account</button></center>
-            <center><p>Already have an account?<a href="./Signin.jsx" style={{fontWeight: "bolder", textDecoration: "none"}}>Sign in</a></p></center>
+              <center><button class="create" >Create Account</button>
+              </center>
+            <center>
+            <p>
+                Already have an account?
+                <Link to="/Signin" style={{fontWeight: "bolder", textDecoration: "none"}}>
+            Sign in
+            </Link>
+            </p>
+            </center>
+            <Outlet/>
              </>
      );
 
